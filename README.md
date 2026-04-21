@@ -1,6 +1,6 @@
-# 🌦️ Weather Prediction and Climate Pattern Analysis System
+# Weather Prediction and Climate Pattern Analysis System
 
-## 📌 Project Description
+## Project Description
 This project uses mathematical concepts like:
 - Partial Differential Equations
 - Vector Spaces
@@ -8,26 +8,26 @@ This project uses mathematical concepts like:
 
 to analyze and predict weather patterns.
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - NumPy
 - Matplotlib
 - Tkinter
 - OpenWeatherMap API
 
-## 📊 Features
+## Features
 - Real-time weather data
 - Temperature prediction
 - Graph visualization
 - Trend analysis
 
-## 📁 Files Included
+## Files Included
 - Weather_Graph.py → Main code
 - Report → Full project explanation
 - PPT → Presentation
 - Proposal → Initial design
 
-## 👩‍💻 Team Members
+## Team Members
 - Hima Lilibel
 - Rithanya S
 - Benitaa E
